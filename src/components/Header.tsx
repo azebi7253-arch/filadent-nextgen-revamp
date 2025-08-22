@@ -32,9 +32,9 @@ const Header = () => {
         {/* Main navigation */}
         <div className="flex items-center justify-between py-4">
           <div className="flex items-center">
-            <h1 className="text-2xl font-bold bg-gradient-primary bg-clip-text text-transparent">
+            <div className="text-2xl font-bold bg-gradient-primary bg-clip-text text-transparent" role="banner" aria-label="Filadent">
               Filadent
-            </h1>
+            </div>
           </div>
 
           {/* Desktop Navigation */}
