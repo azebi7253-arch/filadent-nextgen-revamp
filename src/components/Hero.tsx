@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Shield, Users, Award } from "lucide-react";
-import heroImage from "@/assets/hero-dental-clinic.jpg";
+import heroImage from "@/assets/hero-modern-dental.jpg";
+import amazingDentalCare from "@/assets/amazing-dental-care.jpg";
 
 const Hero = () => {
   return (
@@ -56,23 +57,14 @@ const Hero = () => {
             </div>
           </div>
 
-          {/* Stats Cards */}
-          <div className="grid grid-cols-2 gap-6 animate-slide-up">
-            <div className="medical-card p-6 text-center">
-              <div className="text-3xl font-bold text-primary mb-2">15,000+</div>
-              <div className="text-sm text-muted-foreground">Successful Treatments</div>
-            </div>
-            <div className="medical-card p-6 text-center">
-              <div className="text-3xl font-bold text-primary mb-2">99%</div>
-              <div className="text-sm text-muted-foreground">Patient Satisfaction</div>
-            </div>
-            <div className="medical-card p-6 text-center">
-              <div className="text-3xl font-bold text-primary mb-2">24/7</div>
-              <div className="text-sm text-muted-foreground">Emergency Care</div>
-            </div>
-            <div className="medical-card p-6 text-center">
-              <div className="text-3xl font-bold text-primary mb-2">ISO</div>
-              <div className="text-sm text-muted-foreground">Certified Facility</div>
+          {/* Amazing Dental Image */}
+          <div className="animate-slide-up">
+            <div className="medical-card p-2 overflow-hidden">
+              <img 
+                src={amazingDentalCare} 
+                alt="Amazing dental care with perfect smile and modern technology"
+                className="w-full h-full object-cover rounded-lg"
+              />
             </div>
           </div>
         </div>
